@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Weather app</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="nav-bar">
+      <div class="logo">
+        <img src="assets/images/logo.svg" alt="" />
+      </div>
+      <div class="dropDownBtn">
+        <button id="dropDownBtn">
+          <img src="assets/images/icon-units.svg" alt="" />
+          <span>Units</span>
+          <img src="assets/images/icon-dropdown.svg" alt="" />
+        </button>
+      </div>
+    </div>
+    <div class="main-text">
+      <h1>How's the sky looking Today</h1>
+
+      <div class="inputWraper">
+        <div class="inputBtn">
+          <img src="assets/images/icon-search.svg" alt="" />
+          <input type="text" placeholder="Search for a place..." />
+        </div>
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+    <div class="main-section">
+      <div class="main-left">
+        <div class="current-weather-card">
+          <div class="current-weather-card-location">
+            <h2 id="current-location"></h2>
+            <h2 id="current-Time"></h2>
+          </div>
+          <div class="current-temp-sky">
+            <div id="weather-image"></div>
+            <div class="current-temp">
+              <h1 id="current-Temp"></h1>
+            </div>
+          </div>
+        </div>
+        <div class="weather-metrics-grid">
+          <div class="weather-metrics-grid-box">
+            <p>Feels Like</p>
+            <h2 id="feels-like"></h2>
+          </div>
+          <div class="weather-metrics-grid-box">
+            <p>Humidity</p>
+            <h2 id="humidity"></h2>
+          </div>
+          <div class="weather-metrics-grid-box">
+            <p>Wind</p>
+            <h2 id="wind"></h2>
+          </div>
+          <div class="weather-metrics-grid-box">
+            <p>Precipitation</p>
+            <h2 id="precipitation"></h2>
+          </div>
+        </div>
+
+        <div class="daily-forecast-container">
+          <h1 id="daily-forecast">Daily Forecast</h1>
+          <div class="daily-forecast-container-boxs">
+            <div class="box">
+
+            </div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+          </div>
+        </div>
+      </div>
+      <div class="main-right">
+        <div class="main-right-box main-right-box1">
+          <p>Hourly forecast</p>
+          <button>
+            <span id="hourly-date">Thuesday</span>
+            <img src="assets/images/icon-dropdown.svg" alt="" />
+          </button>
+        </div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+        <div class="main-right-box"></div>
+      </div>
+    </div>
+    <!-- Units
+
+  Switch to Imperial/Metric
+
+  Temperature
+
+  Celsius (°C)
+  Fahrenheit (°F)
+
+  Wind Speed
+
+  km/h
+  mph
+
+  Precipitation
+
+  Millimeters (mm)
+  Inches (in)
+
+  How's the sky looking today?
+
+  Search for a city, e.g., New York
+  Search
+
+  Feels like -->
+    <!-- Insert temperature here -->
+
+    <!-- Humidity -->
+    <!-- Insert humidity here -->
+
+    <!-- Wind -->
+    <!-- Insert wind here -->
+
+    <!-- Precipitation -->
+    <!-- Insert precipitation here -->
+
+    <!-- Daily forecast -->
+    <!-- Insert daily forecast for the next 7 days here -->
+
+    <!-- Hourly forecast -->
+    <!-- Insert hourly forecast for the selected day here -->
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
